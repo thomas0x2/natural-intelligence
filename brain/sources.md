@@ -69,6 +69,20 @@ A starting list of places to watch. Add to it whenever something proves useful, 
 - bioRxiv synthetic biology · https://www.biorxiv.org/collection/synthetic-biology · Preprints on genetic circuits and cellular computation.
 - arXiv cs.ET and q-bio.MN · https://arxiv.org/list/cs.ET/recent · Emerging technologies (unconventional computing) and molecular networks.
 
+## Space exploration
+
+- Libre Space Foundation · https://libre.space · Nonprofit building open-source space technology; projects include SatNOGS and open CubeSat hardware.
+- SatNOGS · https://satnogs.org · Global open-source network of satellite ground stations anyone can build and join; open data from every observation.
+- F Prime (NASA JPL) · https://github.com/nasa/fprime · Open-source (Apache 2.0) flight software framework for small spacecraft and instruments; flew on the Ingenuity Mars helicopter.
+- core Flight System (NASA Goddard) · https://github.com/nasa/cFS · Open-source flight software framework used across NASA missions.
+- Orekit · https://www.orekit.org · Open-source (Apache 2.0) space flight dynamics library: orbits, propagation, maneuvers.
+- CelesTrak · https://celestrak.org · Free orbital element sets and satellite catalog data, run independently by T.S. Kelso.
+- GCAT and Jonathan's Space Report · https://planet4589.org · Jonathan McDowell's independent, openly licensed catalog of every launch and artificial space object, plus his launch report.
+- NASA Planetary Data System · https://pds.nasa.gov · The public archive of NASA planetary mission data, raw and processed.
+- Breakthrough Listen open data · https://breakthroughinitiatives.org/opendatasearch · Public archive of radio and optical technosignature search data; Berkeley SETI also publishes ML work on it.
+- The Planetary Society · https://www.planetary.org · Member-funded nonprofit; good long-form explainers and open advocacy (LightSail).
+- arXiv astro-ph.EP and astro-ph.IM · https://arxiv.org/list/astro-ph.IM/recent · Planetary science and instrumentation preprints, where open instruments and pipelines show up.
+
 ## Commons and policy
 
 - Open Source Initiative · https://opensource.org · Including the Open Source AI Definition.
