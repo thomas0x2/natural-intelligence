@@ -16,7 +16,7 @@ A short opening note for this edition.
 
 ## Building with AI
 
-A faster way to cluster, an inference engine you build yourself one kernel at a time, and an agent's eight-hour weight edit turned into one equation.
+A faster way to cluster, an inference engine you build yourself one kernel at a time, an agent's eight-hour weight edit turned into one equation, and a model that thinks by running its middle layers three times.
 
 ### e-means
 
@@ -53,6 +53,18 @@ Nathan Barry took the edit apart. It turns out to do one simple thing: in two la
 That is why we list it. It takes an impressive result and finds the mechanism under it, and it shows how much of "editing a mind" can be ordinary linear algebra. Barry is clear about the limits: one model, one failure mode, and the two layers still come from the agent's work. How to pick layers without an agent is an open question. The solver is his own GPU implementation, and the full evaluations want a CUDA GPU with 24 GB or more.
 
 > **Access** · [nathan.rs](https://nathan.rs/posts/weight-space-lp/) · Open source (MIT, [github.com/nathanrs/weight-space-lp](https://github.com/nathanrs/weight-space-lp)); Qwen3.5-0.8B under its own license · Free · Python 3.12 on an Apple Silicon or CUDA machine for the solve; a 24 GB GPU for the benchmark runs
+
+### Inkling 2 Mini
+
+![Coloured dots swirling around two lobes of the Lorenz attractor, with a white path looping from one lobe to the other](/art/plates/26-strange-attractor.jpg "Plate 26 · Strange attractor")
+
+Most language models get deeper by adding layers. Inkling 2 Mini, from Thinking Machines, gets deeper by going round again. It stores 24 layers, and the middle 12 run three times for every token with the same weights, so 24 layers of weights do 48 layers of work. A learned gate decides how much of the previous pass to carry into the next one, and it starts closed, so training begins from an ordinary model. It is a mixture-of-experts (MoE) model with 26.4 billion parameters in total and 3.4 billion active per token, about 5.4 billion counting the repeats. It reads text and images, writes text, and takes a context of up to 1 million tokens.
+
+It is the first looped model from a frontier lab that you can download and take apart. Thinking Machines says what looping buys and what it does not: "looping improves the model's reasoning, it doesn't enable its weights to store more facts." They report that a non-looped twin needed 140% more inference compute to reach the same loss on long agent traces, and that the looped model can "reason longer without writing its reasoning down", which they point out matters for anyone trying to monitor what a model is thinking. A companion research model that runs one to five passes is listed but not yet open.
+
+It is not a laptop model for everyone. The release is about 20 GB in NVFP4 and MXFP8, and the card asks for 32 GB of memory or an NVIDIA DGX Spark. Community GGUF quantizations go down to about 10 GB, but they are untested on a 16 GB machine and the smallest are low quality. The card warns that it can get stuck in long reasoning loops, states wrong facts with confidence, and "may take destructive actions, such as deleting or overwriting files, without confirmation" in agent use. The weights are Apache 2.0, but the card also links an acceptable use policy that restricts some uses and can change at any time. Training data and training code are not released, and benchmarks are the maker's own.
+
+> **Access** · [huggingface.co/thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · Open weights (Apache 2.0, plus Thinking Machines' acceptable use policy) · Free · A Mac with 32 GB or more, or a GPU with 32 GB; Transformers, vLLM, SGLang, llama.cpp, Ollama or MLX
 
 ## On Your Own Machine
 

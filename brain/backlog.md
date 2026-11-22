@@ -43,3 +43,4 @@ Drop ideas here as they come. When one goes into an edition, move it to the "Use
 - LFM3-1.7B (Liquid AI) · Edition 001 draft
 - Weight-space LP (Nathan Barry) · Edition 001 draft
 - smolmaxxing (Mohamed Rashad) · Edition 001 draft
+- Inkling 2 Mini (Thinking Machines, 2026-11-20) · Edition 001 draft
