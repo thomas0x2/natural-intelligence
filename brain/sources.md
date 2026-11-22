@@ -56,6 +56,19 @@ A starting list of places to watch. Add to it whenever something proves useful, 
 - RISC-V International · https://riscv.org · The open instruction set architecture.
 - CHIPS Alliance · https://www.chipsalliance.org · Open-source hardware tools and IP.
 
+## Biological computing
+
+- FinalSpark Neuroplatform · https://finalspark.com/neuroplatform · Remote access to human brain organoids on electrode arrays for wetware computing research. Commercial (rented access); its platform paper is open access in *Frontiers in Artificial Intelligence* (2024).
+- Cortical Labs · https://corticallabs.com · Makers of DishBrain and the CL1, cultured neurons on silicon. Closed commercial hardware, but a bellwether for the field.
+- Qian Lab, Caltech · https://qianlab.caltech.edu · Lulu Qian's group: DNA neural networks, molecular robots, molecular programming.
+- DNA and Natural Algorithms Group, Caltech · https://www.dna.caltech.edu · Erik Winfree's group: DNA strand displacement, algorithmic self-assembly, molecular programming tools.
+- Molecular Information Systems Lab, UW · https://misl.cs.washington.edu · DNA data storage and molecular computing with Microsoft Research.
+- DNA Computing and Molecular Programming conference (ISNSCE) · https://isnsce.org/conferences/ · The field's main annual conference; proceedings are open in LIPIcs.
+- Cello (CIDAR Lab) · https://github.com/CIDARLAB/cello · Genetic circuit design automation: compile a logic spec to DNA. Also Cello-v3-Core.
+- Levin Lab, Tufts · https://drmichaellevin.org · Bioelectricity, basal cognition and xenobots; a strongly functionalist view of cognition in cells and tissues.
+- bioRxiv synthetic biology · https://www.biorxiv.org/collection/synthetic-biology · Preprints on genetic circuits and cellular computation.
+- arXiv cs.ET and q-bio.MN · https://arxiv.org/list/cs.ET/recent · Emerging technologies (unconventional computing) and molecular networks.
+
 ## Commons and policy
 
 - Open Source Initiative · https://opensource.org · Including the Open Source AI Definition.

@@ -22,12 +22,13 @@ Look for things that appeared or changed meaningfully in roughly the last 48 hou
 - New or newly notable open-source projects: models, libraries, agent frameworks and harnesses, local-inference tools, interpretability tools, neuroscience software, chip design tools.
 - Open-weights model releases, with their real license.
 - Datasets, benchmarks and evaluation suites, especially ones that measure understanding rather than leaderboards.
-- Papers and preprints that ship code or explain a mechanism well (arXiv cs.LG, cs.AI, cs.AR, q-bio.NC; bioRxiv neuroscience).
+- Papers and preprints that ship code or explain a mechanism well (arXiv cs.LG, cs.AI, cs.AR, cs.ET, q-bio.NC, q-bio.MN; bioRxiv neuroscience and synthetic biology).
 - Books, including new releases and free online editions.
 - Long-form blog posts and essays with lasting value, not news takes.
 - Open hardware: dev boards, RISC-V cores, open PDK news, Tiny Tapeout shuttles, neuromorphic chips, sensors.
 - Courses, lecture series and textbooks.
 - Art and visualization that helps people see minds, brains or machines.
+- Biological computing: computation done by living or molecular matter. That covers wetware and organoid computing (cultured neurons or brain organoids trained to do tasks), neuron-on-chip and multi-electrode-array systems, DNA and molecular computing (strand displacement circuits, DNA neural networks, molecular programming), DNA data storage, and cellular or synthetic-biology computation (genetic logic circuits, design tools like Cello, basal cognition in cells and tissues). Prefer open protocols, open datasets, open design tools and papers with methods you can reproduce. Commercial platforms such as cloud-rentable organoids are usually **Closed**: list them only when they are genuinely new and say what access costs. Tag these `neuro` when the substrate is neurons, `hardware` when it is a computing system or chip, and `minds` when the point is what counts as computation or cognition. Note the ethics question plainly when an item uses human-derived neurons, without hype or doom.
 
 Start with the watchlist in `sources.md`, then search the web broadly (GitHub trending, Hugging Face, Hacker News front page and "Show HN", lab and project blogs, arXiv listings). Open each candidate's primary source before listing it.
 
